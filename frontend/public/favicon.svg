@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="StartupGrowth">
+  <defs>
+    <linearGradient id="favicon-gradient" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B76E79" />
+      <stop offset="1" stop-color="#722F37" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#favicon-gradient)" />
+  <path d="M15 45 L27 33 L35 39 L48 23" fill="none" stroke="#ffffff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M38 23 H48 V33" fill="none" stroke="#F8F1E7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15 51 H49" fill="none" stroke="#F0D5D9" stroke-width="3.2" stroke-linecap="round" />
+</svg>

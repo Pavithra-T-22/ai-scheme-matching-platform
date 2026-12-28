@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build output
+dist/
+build/
+.vite/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# RAG source documents, generated data and QA artefacts
+knowledge_base/
+qa/
+tunnel.pid
+
+# RAG runtime data
+backend/data/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+/freebuff-sites-build/

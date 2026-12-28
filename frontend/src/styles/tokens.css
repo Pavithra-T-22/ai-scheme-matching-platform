@@ -1,0 +1,118 @@
+:root {
+  /* Typography */
+  --font-display: 'Manrope Variable', 'Manrope', 'Segoe UI', sans-serif;
+  --font-body: 'DM Sans Variable', 'DM Sans', 'Segoe UI', sans-serif;
+
+  /* StartupGrowth core palette */
+  --burgundy: #722f37;
+  --rose: #b76e79;
+  --cream: #f8f1e7;
+  --dark-burgundy: #4a1f27;
+  --white: #ffffff;
+
+  /* Brand scales. Navy slots carry burgundy. Teal slots carry rose and burgundy actions. */
+  --navy-950: #2a0f14;
+  --navy-900: #4a1f27;
+  --navy-800: #5c2630;
+  --navy-700: #722f37;
+  --navy-600: #8a3b45;
+  --navy-500: #9f4c57;
+
+  --teal-800: #4a1f27;
+  --teal-700: #722f37;
+  --teal-600: #b76e79;
+  --teal-500: #b76e79;
+  --teal-400: #c98c96;
+  --teal-300: #e3b3ba;
+  --teal-200: #f0d5d9;
+  --teal-100: #f8e7e9;
+  --teal-50: #fcf4f3;
+
+  /* Semantic text colours */
+  --heading: #4a1f27;
+  --text-strong: #4a1f27;
+  --accent-text: #8a3b46;
+  --accent-text-strong: #722f37;
+
+  /* Neutrals */
+  --ink: #3b1a21;
+  --muted: #6e5560;
+  --muted-light: #80666f;
+  --line: #ead9cd;
+  --line-strong: #d9c4b6;
+  --surface: #ffffff;
+  --canvas: #f8f1e7;
+
+  /* Top header and overlay helpers */
+  --header-surface: rgba(255, 255, 255, 0.96);
+  --header-surface-solid: #fdf9f4;
+  --page-glow: rgba(248, 231, 233, 0.75);
+
+  /* Feedback */
+  --danger-600: #b42318;
+  --danger-50: #fef3f2;
+  --notice-bg: #fdf1f2;
+  --notice-border: #f0d5d9;
+  --notice-text: #722f37;
+
+  /* Shape and depth */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --shadow-sm: 0 1px 2px rgba(74, 31, 39, 0.04), 0 8px 24px rgba(74, 31, 39, 0.06);
+  --shadow-md: 0 18px 44px rgba(74, 31, 39, 0.12);
+  --shadow-lg: 0 30px 70px rgba(42, 15, 20, 0.28);
+
+  /* Layout */
+  --container: 1200px;
+  --header-height: 78px;
+  --section-space: clamp(72px, 8vw, 112px);
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+
+  --heading: #f8ece7;
+  --text-strong: #f4e6e0;
+  --accent-text: #e2aeb6;
+  --accent-text-strong: #efc7cd;
+
+  --ink: #f1e3de;
+  --muted: #cbb6b8;
+  --muted-light: #b79fa3;
+  --line: #3d2a31;
+  --line-strong: #58404a;
+  --surface: #241a1e;
+  --canvas: #1a1114;
+
+  --navy-950: #190d11;
+  --navy-900: #2a141b;
+  --navy-800: #3b1c25;
+  --navy-700: #5a2530;
+  --navy-600: #7c3540;
+
+  --teal-800: #f0c9cf;
+  --teal-700: #d99aa5;
+  --teal-600: #cf8c97;
+  --teal-500: #c27d88;
+  --teal-400: #d59ba4;
+  --teal-300: #edc3c9;
+  --teal-200: #4b3038;
+  --teal-100: #3a252c;
+  --teal-50: #2b1b20;
+
+  --header-surface: rgba(26, 17, 20, 0.94);
+  --header-surface-solid: #1f1418;
+  --page-glow: rgba(90, 37, 48, 0.45);
+
+  --danger-600: #ff8f86;
+  --danger-50: #3a1f20;
+  --notice-bg: #2d1c22;
+  --notice-border: #4b333c;
+  --notice-text: #efc7cd;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24), 0 8px 24px rgba(0, 0, 0, 0.22);
+  --shadow-md: 0 18px 44px rgba(0, 0, 0, 0.34);
+}
